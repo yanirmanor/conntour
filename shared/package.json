@@ -1,0 +1,10 @@
+{
+  "name": "@conntour/shared",
+  "version": "1.0.0",
+  "main": "dist/types.js",
+  "types": "dist/types.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc"
+  }
+}

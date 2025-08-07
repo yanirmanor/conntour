@@ -1,0 +1,26 @@
+{
+  "name": "conntour",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend",
+    "shared"
+  ],
+  "scripts": {
+    "build:shared": "npm run build -w @conntour/shared",
+    "build:frontend": "npm run build -w frontend",
+    "build:backend": "npm run build -w backend",
+    "build": "npm-run-all build:shared build:frontend build:backend",
+
+    "watch:shared": "tsc -w -p shared/tsconfig.json",
+
+    "dev:frontend": "npm run dev -w frontend",
+    "dev:backend": "npm run dev -w backend",
+
+    "dev": "npm-run-all --parallel watch:shared dev:backend dev:frontend"
+  },
+  "devDependencies": {
+    "npm-run-all": "^4.1.5",
+    "typescript": "^5.8.3"
+  }
+}
